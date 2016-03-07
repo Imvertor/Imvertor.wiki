@@ -24,25 +24,15 @@ Er zijn meerdere Imvertor applicaties mogelijk, die dan ook verschillende steps 
 
 Het ontwikkelen van een Imvertor applicatie bestaat uit:
 
-- '''Maak een Java applicatie (met een “main” method). '''
+# '''Maak een Java applicatie (met een “main” method). ''' Volg daarin de opzet van het Imvertor framework. Makkelijkste is uit te gaan van de standaard applicatie en deze aan te passen.
 
-Volg daarin de opzet van het Imvertor framework. Makkelijkste is uit te gaan van de standaard applicatie en deze aan te passen.
+# '''Kies de stappen die je wilt nemen. ''' Gebruik daarbij de bestaande steps, of maak je eigen variant in Java.
 
-- '''Kies de stappen die je wilt nemen. '''
+# '''Stel per stap de configuratie op, of pas de bestaande aan.''' Als je nieuwe argumenten wilt opnemen aan de prompt, of nieuwe stylesheets introduceert, leg je dat hier vast.
 
-Gebruik daarbij de bestaande steps, of maak je eigen variant in Java.
+# '''Richt de stylesheets in naar afwijkende wensen.''' Als je een ander type XML schema wilt maken als beschikbaar is, introduceer je daarvcoor je eigen stylesheet(s). In de configuratie geef je op welke stylesheets moeten worden gebruikt in de transformatie naar XML schema. 
 
-- '''Stel per stap de configuratie op, of pas de bestaande aan.'''
-
-Als je nieuwe argumenten wilt opnemen aan de prompt, of nieuwe stylesheets introduceert, leg je dat hier vast.
-
-- '''Richt de stylesheets in naar afwijkende wensen.'''
-
-Als je een ander type XML schema wilt maken als beschikbaar is, introduceer je daarvcoor je eigen stylesheet(s). In de configuratie geef je op welke stylesheets moeten worden gebruikt in de transformatie naar XML schema. 
-
-- '''Richt per stap een report-stylesheet in.'''
-
-Deze stylesheet moet het standard rapportage XML formaat oplevert. Imvertor zal deze reports van alle stappen later samenvoegen.
+# '''Richt per stap een report-stylesheet in.''' Deze stylesheet moet het standard rapportage XML formaat oplevert. Imvertor zal deze reports van alle stappen later samenvoegen.
 
 Een voorbeeld is een “Imvertor applicatie” waarbij een UML klassediagram alleen wordt omgezet in documentatie. Daarvoor zijn alleen de volgende stappen nodig: 
 
@@ -59,14 +49,10 @@ Hieronder schematisch een overzicht:
 
 De blauwe rechthoeken verbeelden Java klassen, de gele “functionele stappen”, dus “iets wat gedaan moet worden”. 
 
-- Imvertor applicatie variant 1 maakt gebruik van functionele stappen A, B, en C (bijv.: A = lees XMI, B = valideer, C = rapporteer). Het uitlezen van XMI gaat volgens methode 1 (Step A variant 1), het valideren volgens Step B variant 1, en het rapporteren volgens Step C variant 1.
+# Imvertor applicatie variant 1 maakt gebruik van functionele stappen A, B, en C (bijv.: A = lees XMI, B = valideer, C = rapporteer). Het uitlezen van XMI gaat volgens methode 1 (Step A variant 1), het valideren volgens Step B variant 1, en het rapporteren volgens Step C variant 1. Er zijn twee methoden op XMI uit te lezen (step A): er zijn twee variant clases daarvoor. De eerste en tweede lezen dezelfde configuratie, en transformeren XMI met dezelfde XSLT. Beide gaat terug op hetzelfde metamodel.
 
-Er zijn twee methoden op XMI uit te lezen (step A): er zijn twee variant clases daarvoor. De eerste en tweede lezen dezelfde configuratie, en transformeren XMI met dezelfde XSLT. Beide gaat terug op hetzelfde metamodel.
+# Imvertor applicatie variant 2 zet alleen XMI om, en valdeert deze omzetting. Het gebruikt echter een andere validatie aanpak (Step B variant 2).
 
-- Imvertor applicatie variant 2 zet alleen XMI om, en valdeert deze omzetting. Het gebruikt echter een andere validatie aanpak (Step B variant 2).
-
-- Imvertor applicatie variant 3 werkt op direct op het Imvertor XML formaat, dus heeft Step A (het uitlezen van XMI) niet nodig. Het volgt een derde validatie methode (Step B variant 3).
-
-De derde methode gaat terug op dezelfde configuratie als variant 2. De configuratie voor step B heeft echter twee stylesheets nodig om de transformatie uit te voeren. 
+# Imvertor applicatie variant 3 werkt op direct op het Imvertor XML formaat, dus heeft Step A (het uitlezen van XMI) niet nodig. Het volgt een derde validatie methode (Step B variant 3). De derde methode gaat terug op dezelfde configuratie als variant 2. De configuratie voor step B heeft echter twee stylesheets nodig om de transformatie uit te voeren. 
 
 Op deze manier zijn allerlei configuraties realiseerbaar. Alleen het framework staat vast. 
