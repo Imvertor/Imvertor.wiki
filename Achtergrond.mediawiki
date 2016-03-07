@@ -28,65 +28,35 @@ Het informatiemodel (de klasse diagram) is toegankelijk vanuit de Java en XSLT c
 
 Imvertor doet het volgende op basis van een UML bestand dat is opgebouwd conform Imvert en de metamodel regels.
 
-- '''XMI model omzetten naar XML Imvert formaat.'''
+# '''XMI model omzetten naar XML Imvert formaat.''' [https://en.wikipedia.org/wiki/XML_Metadata_Interchange XMI] is de XML export/uitwisselingstaal voor UML. UML tools leveren (al dan niet helemaal onderling uitwisselbaar) een XMI versie op. Imvertor heeft voor XMI 1.1 een vertaler beschikbaar naar Imvertor formaat. 
 
-[https://en.wikipedia.org/wiki/XML_Metadata_Interchange XMI] is de XML export/uitwisselingstaal voor UML. UML tools leveren (al dan niet helemaal onderling uitwisselbaar) een XMI versie op. Imvertor heeft voor XMI 1.1 een vertaler beschikbaar naar Imvertor formaat. 
+# '''Imvert omzetten naar XML schema.''' Er zijn meerdere “conventies” die men kan volgen bij het opstelen van een XML schema. Op basis van Imvert kan de passende XML schema vorm worden gerealiseerd.
 
-- '''Imvert omzetten naar XML schema'''
+# '''Samenvoegen historie vanuit MsExcel in één overzicht per package en klasse.''' Er is een MsExcel sjabloon beschikbaar waarin de aanpassingen die zijn doorgevoerd in de modellen kunnen worden bijgehouden. Deze informatie wordt in rapportages bij iedere release geintegreerd aangeboden.
 
-Er zijn meerdere “conventies” die men kan volgen bij het opstelen van een XML schema. Op basis van Imvert kan de passende XML schema vorm worden gerealiseerd.
+# '''Vaststellen of UML voldoet aan regels van het metamodel.''' Als er wordt afgeweken van het metamodel kunnen onvoorziene problemen optreden. Een van de eerste stappen is dan ook het checken of wordt voldaan aan de regels van het metamodel. 
 
-- '''Samenvoegen historie vanuit MsExcel in één overzicht per package en klasse.'''
+# '''Vaststellen of UML voldoet aan regels van afleiding van modellen (''derivation'').''' Modellen bouwen voort op onderliggende modellen. Doen ze dat goed? Per soort toepassing kunnen specifieke afleidingsregels gelden. 
 
-Er is een MsExcel sjabloon beschikbaar waarin de aanpassingen die zijn doorgevoerd in de modellen kunnen worden bijgehouden. Deze informatie wordt in rapportages bij iedere release geintegreerd aangeboden.
+# '''Integreren van eigenschappen van onderliggend (basis-)model met applicatie model.''' Als een model voortbouwt op een andere model, kan het automatisch informatie overnemen: documentatie, datatypen, cardinaliteiten, metadata. 
 
-- '''Vaststellen of UML voldoet aan regels van het metamodel.'''
+# '''Vaststellen of aanpassingen zijn doorgevoerd die acceptabel zijn voor het uitbrengen van een nieuwe release.''' Het kan zijn dat een nieuwe release geen technische impact heeft, het betreft eigenlijk alleen een aanpassing van documentatie of metadata. Of dit ook werkelijk het geval is moet worden getest middels geautomatiseerde ''model vergelijking''.
 
-Als er wordt afgeweken van het metamodel kunnen onvoorziene problemen optreden. Een van de eerste stappen is dan ook het checken of wordt voldaan aan de regels van het metamodel. 
+# '''Koppelen met beschrijvingen uit het semantisch model.''' Het semantisch model is beschikbaar als [https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System SKOS] ([https://en.wikipedia.org/wiki/Resource_Description_Framework RDF]). Vanuit het UML model wordt verwezen naar deze informatie, en in documentatie moet deze koppeling worden gecheckt, en tot op zekere hoogte worden geintegreerd.
 
-- '''Vaststellen of UML voldoet aan regels van afleiding van modellen (''derivation'').'''
+# '''Genereren technische documentatie (''reporting''). ''' Voor technische of functionele doelen zijn rapportages noodzakelijk: lijsten van alle klassen, historie, informatie over de argumenten en configuratie, et cetera. Deze deel-reporten worden geintegeerd in een totaalrapport, in HTML. Het wordt opgeleverd náást de XML schema’s.
 
-Modellen bouwen voort op onderliggende modellen. Doen ze dat goed? Per soort toepassing kunnen specifieke afleidingsregels gelden. 
+# '''Genereren van UML documentatie conform volgens een gestandaardiseerde representatie.''' Er zijn beginnende initiatieven om de UML documentatie te standaardiseren. Een vaste rapportage vorm die makkelijk als MsWord of als HTML kan worden aangeboden. 
 
-- '''Integreren van eigenschappen van onderliggend (basis-)model met applicatie model.'''
+# '''Vergelijken van releases van modellen.''' Op verzoek kan een documentatie release worden uitgebracht. Er wordt vastgesteld of geen structurele aanpassingen zijn doorgevoerd. Ook kan een client en supplier toepassing worden vergeleken, of de huidige met een voorgaande release van het model. 
 
-Als een model voortbouwt op een andere model, kan het automatisch informatie overnemen: documentatie, datatypen, cardinaliteiten, metadata. 
-
-- '''Vaststellen of aanpassingen zijn doorgevoerd die acceptabel zijn voor het uitbrengen van een nieuwe release.'''
-
-Het kan zijn dat een nieuwe release geen technische impact heeft, het betreft eigenlijk alleen een aanpassing van documentatie of metadata. Of dit ook werkelijk het geval is moet worden getest middels geautomatiseerde ''model vergelijking''.
-
-- '''Koppelen met beschrijvingen uit het semantisch model.'''
-
-Het semantisch model is beschikbaar als [https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System SKOS] ([https://en.wikipedia.org/wiki/Resource_Description_Framework RDF]). Vanuit het UML model wordt verwezen naar deze informatie, en in documentatie moet deze koppeling worden gecheckt, en tot op zekere hoogte worden geintegreerd.
-
-- '''Genereren technische documentatie (''reporting''). '''
-
-Voor technische of functionele doelen zijn rapportages noodzakelijk: lijsten van alle klassen, historie, informatie over de argumenten en configuratie, et cetera. Deze deel-reporten worden geintegeerd in een totaalrapport, in HTML. Het wordt opgeleverd náást de XML schema’s.
-
-- '''Genereren van UML documentatie conform volgens een gestandaardiseerde representatie.'''
-
-Er zijn beginnende initiatieven om de UML documentatie te standaardiseren. Een vaste rapportage vorm die makkelijk als MsWord of als HTML kan worden aangeboden. 
-
-- '''Vergelijken van releases van modellen.'''
-
-Op verzoek kan een documentatie release worden uitgebracht. Er wordt vastgesteld of geen structurele aanpassingen zijn doorgevoerd. Ook kan een client en supplier toepassing worden vergeleken, of de huidige met een voorgaande release van het model. 
-
-- '''Samenstellen geïntegreerde distributie (“release”), als ZIP bestand. '''
-
-Het eindproduct is een pakket met alle opgeleverde specificaties en documentatie. Dit wordt onder een specifieke naam als ZIP beschikbaar gesteld. 
+# '''Samenstellen geïntegreerde distributie (“release”), als ZIP bestand. ''' Het eindproduct is een pakket met alle opgeleverde specificaties en documentatie. Dit wordt onder een specifieke naam als ZIP beschikbaar gesteld. 
 
 Als een Enterprise Architect file (EAP) is aangeleverd (in plaats van XMI), en als Enterprise Architect beschikbaar is op het systeem, kan Imvertor “praten” met EA, en bestanden lezen en schrijven.
 
-- '''EAP omzetten naar XMI.'''
+# '''EAP omzetten naar XMI.''' Het omzetten van XMI wordt door Imvertor “onder water” uitgevoerd.
 
-Het omzetten van XMI wordt door Imvertor “onder water” uitgevoerd.
+# '''Genereren Enterprise Architect UML documentatie in HTML vorm.''' De standaard HTML rapportage module van EA wordt aangeroepen en uitgevoerd. 
 
-- '''Genereren Enterprise Architect UML documentatie in HTML vorm.'''
-
-De standaard HTML rapportage module van EA wordt aangeroepen en uitgevoerd. 
-
-- '''Samenstellen Enterprise Architect sjabloon voor toekomstige, van dit model afgeleide modellen.'''
-
-Er zijn specifieke regels voor een afgeleid model van het onderliggende model. Imvertor kan deze uitvoeren en er zorg voor dragen dat de afleiding correct verloopt.
+# '''Samenstellen Enterprise Architect sjabloon voor toekomstige, van dit model afgeleide modellen.''' Er zijn specifieke regels voor een afgeleid model van het onderliggende model. Imvertor kan deze uitvoeren en er zorg voor dragen dat de afleiding correct verloopt.
 
