@@ -1,6 +1,4 @@
-Welkom in de Imvertor OS Wiki. 
-
-*This wiki is in Dutch. A translated version will be made available in time.*
+('''This wiki is in Dutch. A translated version will be made available in time.''')
 
 = Introductie =
 Imvertor is een software toepassing die [https://en.wikipedia.org/wiki/Class_diagram UML klassediagrammen] vertaalt in schema’s. De diagrammen worden typisch opgesteld in Enterprise Architect; het resultaat is typisch een [https://en.wikipedia.org/wiki/XML_Schema_(W3C) XML schema]. Op basis van een stappenplan wordt de klassediagram omgezet. Wèlke stappen moeten worden genomen, en hoe deze moeten werken, kan worden geconfigureerd per soort toepassing en doelstelling. 
