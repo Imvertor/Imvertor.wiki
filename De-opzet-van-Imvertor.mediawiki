@@ -1,7 +1,7 @@
 = Globale opzet van Imvertor =
 Hieronder het globale plaatje. Dit is de meest uitgebreide variant in de huidige oplevering; nieuwe stappen kunnen eenvoudig worden toegevoegd, en stappen kunnen worden overgeslagen.
 
-[[Image:]] TODO
+http://www.armatiek.nl/Imvertor/wiki/wiki-imvertor-1.png TODO
 
 De stappen in deze figuur zijn:
 
@@ -45,7 +45,7 @@ In dit stappenplan is dan dus geen plaats ingeruimd voor afleidingscheck, doorko
 
 Hieronder schematisch een overzicht:
 
-[[Image:]] TODO
+Imvertor\wiki\wiki-imvertor-2.png TODO
 
 De blauwe rechthoeken verbeelden Java klassen, de gele “functionele stappen”, dus “iets wat gedaan moet worden”. 
 
